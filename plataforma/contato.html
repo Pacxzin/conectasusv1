@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta SUS - Contato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Conecta SUS</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="vacinas.html">Vacinação</a></li>
+                <li><a href="exames.html">Exames</a></li>
+                <li><a href="historico.html">Histórico</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li> <!-- Adicionado classe active -->
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <h2>Fale Conosco</h2>
+        <p>Preencha o formulário abaixo para entrar em contato com nossa equipe de suporte ou enviar suas dúvidas.</p>
+
+        <form id="contactForm" class="contact-form">
+            <div class="form-group">
+                <label for="name">Nome Completo:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="subject">Assunto:</label>
+                <input type="text" id="subject" name="subject" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Mensagem:</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Enviar Mensagem</button>
+            <p id="formMessage" style="margin-top: 15px;"></p>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2025 Conecta SUS - Startup Projects.</p>
+    </footer>
+
+    <!-- Não precisamos de html2pdf.js aqui, mas manteremos o script.js -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta SUS - Histórico Médico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Conecta SUS</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="vacinas.html">Vacinação</a></li>
+                <li><a href="exames.html">Exames</a></li>
+                <li><a href="historico.html" class="active">Histórico</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <h2>Histórico Médico</h2>
+        <p>Acesse seu histórico de consultas e procedimentos realizados na rede do SUS.</p>
+
+        <table class="data-table" id="historicoTable">
+            <thead>
+                <tr>
+                    <th>Data</th>
+                    <th>Tipo</th>
+                    <th>Especialidade/Descrição</th>
+                    <th>Unidade de Saúde</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Os dados do histórico serão carregados aqui pelo JavaScript -->
+            </tbody>
+        </table>
+        <br>
+
+        <!-- BOTÃO ADICIONADO AQUI -->
+        <button class="btn-primary" onclick="exportTableToPDF('historicoTable', 'Historico_Medico', [4], 'Histórico Médico')">Exportar PDF</button>
+
+    </main>
+
+    <footer>
+        <p>© 2025 Conecta SUS - Startup Projects.</p>
+    </footer>
+
+    <!-- Scripts necessários -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
